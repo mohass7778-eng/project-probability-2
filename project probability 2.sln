@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "project probability 2", "project probability 2.csproj", "{A9A23181-B5D9-4213-AFF5-17AE41D194ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9A23181-B5D9-4213-AFF5-17AE41D194ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9A23181-B5D9-4213-AFF5-17AE41D194ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9A23181-B5D9-4213-AFF5-17AE41D194ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9A23181-B5D9-4213-AFF5-17AE41D194ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E259DDC8-3710-4DCA-A4AA-47731A8C6CC2}
+	EndGlobalSection
+EndGlobal
